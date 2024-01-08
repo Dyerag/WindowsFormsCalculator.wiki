@@ -1,6 +1,8 @@
-# 1
-Jeg skal undgå at bruge null i fremtiden. Da selvom det virkede fint her,  
-var det kun fordi brugen den var simpel, og i mere komplicerede programmer kan problemer opstå.  
-Og det er når jeg ignorerede de konverterings problemer der opstod når bruger en nullable type.  
+**1**  
+Jeg skal undgå at bruge null i fremtiden. Selvom det virkede fint her,  
+fordi brugen af den var simpel. I mere komplicerede programmer kan værre problemer opstå    
+når man returnerer en nullable type.  
 
-# 2
+**2**  
+jeg har også lært lidt om Events, og det er helt klart noget  
+jeg godt kunne tænke mig at lære mere om.
